@@ -1,0 +1,131 @@
+    .parent{
+        height: 650px;
+        width: 100%;
+        background-color: rgb(4, 4, 49);
+    }
+    .top{
+        height: 80px;
+        width: 100%;
+        
+        display: flex;
+
+    }
+    .top1{
+        height: 80px;
+        width: 25%;
+        
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+    .top2{
+        height: 80px;
+        width: 55%;
+        
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        
+        
+    }
+    .top3{
+        height: 80px;
+        width: 20%;
+        
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        border-left: 2px solid white;
+    }
+    .mid{
+        height: 450px;
+        width: 100%;
+        
+        display: flex;
+    }
+    .mid1{
+        height: 450px;
+        width: 50%;
+        
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        
+    }
+    .mid2{
+        height: 450px;
+        width: 50%;
+        
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        
+        
+    }
+    .mid21{
+        height: 100px;
+        width: 50%;
+        
+    }
+      .mid221{
+        height: 50px;
+        width: 50%;
+        
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+      .mid222{
+        height: 50px;
+        width: 100%;
+        
+        display: flex;
+        gap: 20px;
+    }
+     .mid2221{
+        height: 50px;
+        width: 48%;
+        background-color: rgb(28, 4, 135);
+        border: 2px solid white;
+        color: blue;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+     .mid2222{
+        height: 50px;
+        width: 48%;
+        background-color:  rgb(28, 4, 135);
+        border: 2px solid white;
+        color: blue;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .mid2221:hover{
+        background-color: blue;
+        color: white;
+    }
+    .mid2222:hover{
+        background-color: blue;
+        color: white;
+    }
+    .buttom{
+        height: 120px;
+        width: 100%;
+        
+        display: flex;
+    }
+    .buttom1{
+        height: 110px;
+        width: 25%;
+        border-right: 2px solid white;
+         display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    #home{
+        height: 650px;
+        width: 100%;
+        background-image: linear-gradient( to left ,rgba(0,0,255,0),rgba(0,0,255,1));
+    }
